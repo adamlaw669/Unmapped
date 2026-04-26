@@ -1,0 +1,106 @@
+{
+  "id": "india",
+  "name": "India",
+  "flag": "🇮🇳",
+  "context": "Rural Agricultural Economy",
+  "description": "South Asia — Uttar Pradesh / Bihar rural agricultural context",
+  "language_hint": "hi",
+  "automation_calibration": 1.25,
+  "calibration_note": "LMIC adjustment (+25% vs US baseline): agricultural and routine manual tasks in rural India face higher displacement risk due to rapid mechanisation, combined harvester adoption, and structural shift of displaced workers into urban informal manufacturing.",
+  "education_levels": [
+    "No formal education",
+    "Primary (Class 1–5)",
+    "Upper Primary (Class 6–8)",
+    "Secondary (Class 9–10 / Matriculation)",
+    "Higher Secondary (Class 11–12 / Intermediate)",
+    "ITI / Vocational Certificate",
+    "Diploma (Polytechnic / 3-year)",
+    "Bachelor's degree (BA / BSc / BCom)",
+    "Postgraduate (MA / MSc / MTech)"
+  ],
+  "credential_map": {
+    "Secondary (Class 9–10 / Matriculation)": "ISCED 2",
+    "Higher Secondary (Class 11–12 / Intermediate)": "ISCED 3",
+    "ITI / Vocational Certificate": "ISCED 3–4",
+    "Diploma (Polytechnic / 3-year)": "ISCED 5",
+    "Bachelor's degree (BA / BSc / BCom)": "ISCED 6"
+  },
+  "labor_signals": [
+    {
+      "id": "agricultural_employment",
+      "label": "Agricultural Employment Share",
+      "value": "44.6%",
+      "source": "World Bank WDI, 2023",
+      "note": "Nearly half of India's workforce still in agriculture. Mechanisation is rapidly reducing labour demand in this sector."
+    },
+    {
+      "id": "informal_employment",
+      "label": "Informal Employment Rate",
+      "value": "88.2%",
+      "source": "ILO ILOSTAT, 2023",
+      "note": "Over 88% of Indian workers are in informal employment — skills go unrecognised and wages unprotected."
+    },
+    {
+      "id": "youth_unemployment",
+      "label": "Youth Unemployment (15–24)",
+      "value": "23.4%",
+      "source": "ILO modelled estimate, 2023",
+      "note": "Significantly above the national average. Rural-to-urban migration is the primary coping mechanism for displaced youth."
+    },
+    {
+      "id": "mobile_internet",
+      "label": "Mobile Internet Penetration",
+      "value": "52.4%",
+      "source": "ITU Digital Development, 2023",
+      "note": "Growing fast via Jio, but rural-urban gap remains stark. Low-bandwidth design is essential for reaching rural users."
+    },
+    {
+      "id": "neet_rate",
+      "label": "NEET Rate (15–24, Female)",
+      "value": "48.5%",
+      "source": "World Bank WDI / ILO, 2022",
+      "note": "Female NEET rates are especially high in UP/Bihar — gender gap compounds the skills-invisibility problem."
+    }
+  ],
+  "wittgenstein_projection": {
+    "period": "2025–2035",
+    "region": "Rural India (UP / Bihar)",
+    "findings": [
+      "Secondary school completion projected to rise from ~58% to ~72% of youth cohort by 2035",
+      "Female education attainment growing faster than male — gap narrowing but not yet closed",
+      "Agricultural mechanisation will displace an estimated 15–20 million routine farm jobs by 2030",
+      "Demand for ITI-level technical skills (electrical, plumbing, mobile repair) projected to rise 35% by 2032"
+    ],
+    "source": "Wittgenstein Centre for Demography and Human Capital, 2024 projections"
+  },
+  "opportunity_types": [
+    "Agriculture (precision / upgraded practices)",
+    "Self-employment / artisan trade",
+    "Rural gig economy (platform delivery, e-commerce last mile)",
+    "ITI upskilling pathways (NCVT certification)",
+    "Migration to urban manufacturing / construction"
+  ],
+  "top_growth_sectors": [
+    {
+      "sector": "Mobile & Electronics Repair",
+      "signal": "~30% demand growth in Tier-2/3 cities (2022–2025)",
+      "source": "NASSCOM / IESC 2024"
+    },
+    {
+      "sector": "Agri-Tech & Precision Farming",
+      "signal": "PM-KISAN + Digital Agriculture Mission driving demand for tech-literate farm workers",
+      "source": "Ministry of Agriculture, India 2024"
+    },
+    {
+      "sector": "Construction & Infrastructure",
+      "signal": "PM Gati Shakti build-out requires ~8M skilled workers by 2027",
+      "source": "NITI Aayog Skills Gap Report 2023"
+    }
+  ],
+  "amara_example": {
+    "education": "Higher Secondary (Class 11–12 / Intermediate)",
+    "languages": "Hindi, Bhojpuri, basic English",
+    "experience": "3 years doing mobile phone repair from home in Patna district. Fix screens, charging ports, software issues. Also help with seasonal harvesting and operate a small vegetable cart with my family. Have used WhatsApp to take repair bookings and negotiate with suppliers.",
+    "skills": "Watched YouTube repair tutorials in Hindi. Learnt basic accounting to track repair costs. Can identify parts from exploded diagrams. Working through a free Coursera course on digital marketing on my phone."
+  }
+}

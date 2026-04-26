@@ -1,0 +1,108 @@
+{
+  "id": "nigeria",
+  "name": "Nigeria",
+  "flag": "🇳🇬",
+  "context": "Urban Informal Economy",
+  "description": "Sub-Saharan Africa — Lagos/Abuja urban informal sector",
+  "language_hint": "en",
+  "automation_calibration": 1.15,
+  "calibration_note": "LMIC adjustment (+15% vs US baseline): urban informal jobs in Nigeria face higher displacement risk due to lower barriers to capital substitution, rapid mobile-app penetration in service trades, and limited labour protections in the informal sector.",
+  "education_levels": [
+    "No formal education",
+    "Primary school (JSS1-JSS2 level)",
+    "Junior Secondary School (JSS3 / Basic 9)",
+    "Senior Secondary School (SSS3 / WAEC/NECO)",
+    "Vocational / Technical Certificate (City & Guilds, NABTEB)",
+    "National Diploma (OND)",
+    "Higher National Diploma (HND)",
+    "Bachelor's degree",
+    "Postgraduate (MSc/PhD)"
+  ],
+  "credential_map": {
+    "Junior Secondary School (JSS3 / Basic 9)": "ISCED 2",
+    "Senior Secondary School (SSS3 / WAEC/NECO)": "ISCED 3",
+    "Vocational / Technical Certificate (City & Guilds, NABTEB)": "ISCED 3–4",
+    "National Diploma (OND)": "ISCED 5",
+    "Higher National Diploma (HND)": "ISCED 6",
+    "Bachelor's degree": "ISCED 6"
+  },
+  "labor_signals": [
+    {
+      "id": "informal_employment",
+      "label": "Informal Employment Rate",
+      "value": "92.8%",
+      "source": "ILO ILOSTAT, 2023",
+      "context": "non-agricultural",
+      "note": "Over 9 in 10 Nigerian workers operate in the informal economy — skills go unrecognised, wages are unprotected."
+    },
+    {
+      "id": "youth_unemployment",
+      "label": "Youth Unemployment (15–24)",
+      "value": "13.4%",
+      "source": "ILO modelled estimate, 2023",
+      "note": "Official rate likely understates real exclusion — NEET and underemployment are the real signals."
+    },
+    {
+      "id": "neet_rate",
+      "label": "NEET Rate (15–24)",
+      "value": "32.1%",
+      "source": "World Bank WDI, 2022",
+      "note": "Not in Education, Employment, or Training — nearly 1 in 3 Nigerian youth are structurally excluded."
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per Capita",
+      "value": "$2,184",
+      "source": "World Bank WDI, 2023",
+      "note": "Current USD. Masks severe urban–rural and informal–formal gaps. Real purchasing power concentrated in Lagos, Abuja."
+    },
+    {
+      "id": "mobile_broadband",
+      "label": "Mobile Broadband Penetration",
+      "value": "45.8%",
+      "source": "ITU Digital Development, 2023",
+      "note": "Growing but uneven. Data costs remain a barrier for low-income youth accessing digital upskilling."
+    }
+  ],
+  "wittgenstein_projection": {
+    "period": "2025–2035",
+    "region": "Nigeria",
+    "findings": [
+      "Secondary education attainment projected to rise from ~40% to ~54% of working-age population by 2035",
+      "Tertiary attainment rising from ~8% to ~14%, concentrated in urban areas — rural gap widening",
+      "Skills-credential gap is accelerating: more formal certificates, but informal skills remain unrecognised",
+      "Demand for mid-level technical roles (ISCO Groups 3–4) will outpace supply by approximately 2030"
+    ],
+    "source": "Wittgenstein Centre for Demography and Human Capital, 2024 projections"
+  },
+  "opportunity_types": [
+    "Formal employment (manufacturing, telecoms, finance)",
+    "Self-employment / micro-enterprise",
+    "Gig economy (logistics, on-demand services)",
+    "Vocational upskilling (NABTEB / City & Guilds)",
+    "Digital freelancing (pan-African platforms)"
+  ],
+  "top_growth_sectors": [
+    {
+      "sector": "ICT & Mobile Services",
+      "signal": "27% YoY growth in mobile tech employment (2022–2024)",
+      "source": "NCC / GSMA 2024"
+    },
+    {
+      "sector": "Renewable Energy (Solar)",
+      "signal": "+40% demand for solar installation technicians over 5 years",
+      "source": "IRENA Africa Outlook 2024"
+    },
+    {
+      "sector": "Agri-processing & Cold Chain",
+      "signal": "Largest formal employer with active government formalisation incentives",
+      "source": "World Bank Nigeria Jobs report 2023"
+    }
+  ],
+  "amara_example": {
+    "education": "Senior Secondary School (SSS3 / WAEC/NECO)",
+    "languages": "English, Yoruba, Igbo",
+    "experience": "5 years running a phone repair shop in Lagos. Fix smartphones, tablets, and laptops — screen replacements, motherboard-level diagnosis, software flashing. Order parts from Alaba market. Manage 3 part-time workers. Keep handwritten accounts. Handle customer disputes.",
+    "skills": "Taught myself basic HTML and CSS from YouTube videos. Use WhatsApp Business for customer orders. Can diagnose most Android faults by symptom pattern. Self-studying Python basics on my phone."
+  }
+}
